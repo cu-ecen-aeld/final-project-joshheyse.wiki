@@ -20,3 +20,7 @@ Please use these status icons for the status column:
 | Sprint 2         | :x:    | Josh  | [BeagleCanBus Application](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/4)                   |
 | Sprint 3         | :x:    | Josh  | [Package/Configure BeagleCanBus Application](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/5) |
 | Sprint 3         | :x:    | Josh  | [Test BeagleCanBus Applicaiton Publishing](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/6)   |
+
+## Idenfified Project Blockers
+
+Running a live test will require the race car to be running, which it isn't right now. Hopefully we will have the new motor installed by the time the application is finished.
