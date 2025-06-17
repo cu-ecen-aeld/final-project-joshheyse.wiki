@@ -63,6 +63,10 @@ Application code will be hosted in in a repository at https://github.com/joshhey
 
 [Project Schedule](https://github.com/cu-ecen-aeld/final-project-joshheyse/wiki/Final-Project-Assignment-Schedule)
 
+# Idenfified Blockers
+
+Running a live test will require the race car to be running, which it isn't right now. Hopefully we will have the new motor installed by the time the application is finished.
+
 # References
 
 https://www.beyondlogic.org/adding-can-to-the-beaglebone-black/
