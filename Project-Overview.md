@@ -35,8 +35,7 @@ I have sourced the hardware myself
 
 # Open Source Projects Used
 
-Yocto
-
+- Yocto
 - [Socketcan](https://www.beyondlogic.org/example-c-socketcan-code/)
 
 # Previously Discussed Content
@@ -51,7 +50,7 @@ Yocto
 
 # Shared Material
 
-Besides the Yocto boilerplate, i am unware of any other shared content from the course
+Besides the Yocto boilerplate, I am unware of any other shared content from the course
 
 # Source Code Organization
 
@@ -61,4 +60,4 @@ Application code will be hosted in in a repository at https://github.com/joshhey
 
 # Schedule Page
 
-[Project Overview](Project-Overview.md)
+[Project Schedule](https://github.com/cu-ecen-aeld/final-project-joshheyse/wiki/Final-Project-Assignment-Schedule)
