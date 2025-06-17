@@ -37,6 +37,7 @@ I have sourced the hardware myself
 
 - Yocto
 - [Socketcan](https://www.beyondlogic.org/example-c-socketcan-code/)
+- [MQTT](https://github.com/eclipse-paho/paho.mqtt.c)
 
 # Previously Discussed Content
 
