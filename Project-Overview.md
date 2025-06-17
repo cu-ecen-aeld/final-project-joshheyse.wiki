@@ -61,3 +61,13 @@ Application code will be hosted in in a repository at https://github.com/joshhey
 # Schedule Page
 
 [Project Schedule](https://github.com/cu-ecen-aeld/final-project-joshheyse/wiki/Final-Project-Assignment-Schedule)
+
+# References
+
+https://www.beyondlogic.org/adding-can-to-the-beaglebone-black/
+https://www.beyondlogic.org/example-c-socketcan-code/
+https://wiki.autosportlabs.com/BMW_E46_CAN
+https://aimsportsystems.com.au/download/ecu/stock/bmw/BMW_Mini_100_eng.pdf
+https://forum.beagleboard.org/t/how-to-enable-beaglebone-black-canbus-interface-with-yocto/39897
+https://www.beagleboard.org/boards/beaglebone-black
+https://www.beagleboard.org/projects/beaglebone-black-communication-and-modularity
