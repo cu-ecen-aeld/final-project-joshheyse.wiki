@@ -70,9 +70,10 @@ Running a live test will require the race car to be running, which it isn't righ
 # References
 
 https://www.beyondlogic.org/adding-can-to-the-beaglebone-black/
+https://www.beagleboard.org/boards/beaglebone-black
+https://www.beagleboard.org/projects/yocto-on-beaglebone-black
+https://forum.beagleboard.org/t/how-to-enable-beaglebone-black-canbus-interface-with-yocto/39897
 https://www.beyondlogic.org/example-c-socketcan-code/
 https://wiki.autosportlabs.com/BMW_E46_CAN
 https://aimsportsystems.com.au/download/ecu/stock/bmw/BMW_Mini_100_eng.pdf
-https://forum.beagleboard.org/t/how-to-enable-beaglebone-black-canbus-interface-with-yocto/39897
-https://www.beagleboard.org/boards/beaglebone-black
 https://www.beagleboard.org/projects/beaglebone-black-communication-and-modularity
