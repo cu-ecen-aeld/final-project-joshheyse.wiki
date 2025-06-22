@@ -65,6 +65,10 @@ Application code will be hosted in in a repository at https://github.com/joshhey
 
 [Project Status](https://github.com/users/joshheyse/projects/1/views/1)
 
+# Sprint 1 Update
+
+Purchased and setup Beagle Bone Black and Yocto. After serveral attemps finally got an image flashed on the to the beagle bone blakc with can drivers and mqtt library deps for application development.
+
 # Idenfified Blockers
 
 Running a live test will require the race car to be running, which it isn't right now. Hopefully we will have the new motor installed by the time the application is finished.
