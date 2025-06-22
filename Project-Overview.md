@@ -63,6 +63,8 @@ Application code will be hosted in in a repository at https://github.com/joshhey
 
 [Project Schedule](https://github.com/cu-ecen-aeld/final-project-joshheyse/wiki/Final-Project-Assignment-Schedule)
 
+[Project Status](https://github.com/users/joshheyse/projects/1/views/1)
+
 # Idenfified Blockers
 
 Running a live test will require the race car to be running, which it isn't right now. Hopefully we will have the new motor installed by the time the application is finished.
