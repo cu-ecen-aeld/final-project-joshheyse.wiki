@@ -12,14 +12,14 @@ Please use these status icons for the status column:
 
 ## Project Backlog
 
-| Target Milestone | Status | Owner | Issue Link                                                                                                              |
-| ---------------- | ------ | ----- | ----------------------------------------------------------------------------------------------------------------------- |
-| Sprint 1         | :x:    | Josh  | [Yocto Environment Setup](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1)                    |
-| Sprint 1         | :x:    | Josh  | [Package/Configure CAN Drivers](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2)              |
-| Sprint 1         | :x:    | Josh  | [Package/Configure Network Drivers](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3)          |
-| Sprint 2         | :x:    | Josh  | [BeagleCanBus Application](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/4)                   |
-| Sprint 3         | :x:    | Josh  | [Package/Configure BeagleCanBus Application](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/5) |
-| Sprint 3         | :x:    | Josh  | [Test BeagleCanBus Applicaiton Publishing](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/6)   |
+| Target Milestone | Status             | Owner | Issue Link                                                                                                              |
+| ---------------- | ------------------ | ----- | ----------------------------------------------------------------------------------------------------------------------- |
+| Sprint 1         | :heavy_check_mark: | Josh  | [Yocto Environment Setup](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1)                    |
+| Sprint 1         | :heavy_check_mark: | Josh  | [Package/Configure CAN Drivers](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2)              |
+| Sprint 1         | :heavy_check_mark: | Josh  | [Package/Configure Network Drivers](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3)          |
+| Sprint 2         | :x:                | Josh  | [BeagleCanBus Application](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/4)                   |
+| Sprint 3         | :x:                | Josh  | [Package/Configure BeagleCanBus Application](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/5) |
+| Sprint 3         | :x:                | Josh  | [Test BeagleCanBus Applicaiton Publishing](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/6)   |
 
 ## Idenfified Blockers
 
