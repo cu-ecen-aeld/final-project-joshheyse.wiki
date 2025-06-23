@@ -69,6 +69,10 @@ Application code will be hosted in in a repository at https://github.com/joshhey
 
 Purchased and setup Beagle Bone Black and Yocto. After serveral attemps finally got an image flashed on the to the beagle bone blakc with can drivers and mqtt library deps for application development.
 
+# Sprint 2 Update
+
+Wrote C++ application that listens to messages over CAN bus and publishes them to mqtt. Configured mosquitto mqtt broker and grafana dashboard to view messages.
+
 # Idenfified Blockers
 
 Running a live test will require the race car to be running, which it isn't right now. Hopefully we will have the new motor installed by the time the application is finished.
