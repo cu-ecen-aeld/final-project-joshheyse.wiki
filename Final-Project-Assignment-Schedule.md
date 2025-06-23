@@ -19,8 +19,8 @@ Please use these status icons for the status column:
 | Sprint 1         | :heavy_check_mark: | Josh  | [Package/Configure Network Drivers](https://github.com/joshheyse/aeld_yocto/issues/1)          |
 | Sprint 2         | :heavy_check_mark: | Josh  | [BeagleCanBus Application](https://github.com/joshheyse/aeld_yocto/issues/3)                   |
 | Sprint 2         | :heavy_check_mark: | Josh  | [MQTT Dashboard](https://github.com/joshheyse/aeld_yocto/issues/7)                             |
-| Sprint 3         | :x:                | Josh  | [Package/Configure BeagleCanBus Application](https://github.com/joshheyse/aeld_yocto/issues/5) |
-| Sprint 3         | :x:                | Josh  | [Test BeagleCanBus Applicaiton Publishing](https://github.com/joshheyse/aeld_yocto/issues/4)   |
+| Sprint 3         | :heavy_check_mark: | Josh  | [Package/Configure BeagleCanBus Application](https://github.com/joshheyse/aeld_yocto/issues/5) |
+| Sprint 3         | :heavy_check_mark: | Josh  | [Test BeagleCanBus Applicaiton Publishing](https://github.com/joshheyse/aeld_yocto/issues/4)   |
 
 ## Idenfified Blockers
 
